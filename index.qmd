@@ -42,16 +42,14 @@ For multi-year vendor lock-in or proprietary system upgrades, you work with your
 
 ## Status
 
-I am currently interested in exploring solutions for:  
+[**I’m available for scoped AI and data projects**]{.status-highlight} related to:  
 - Digital government, including mobile government and diplomatic communications.  
 - Fairness, accessibility, and equity from the start of AI development.  
 - AI for cultural and archival materials.  
 
-*I’m available for scoped AI and data projects.*   
-
 ## Curriculum vitæ
 
-Please find a PDF version of my CV here: [Slocinski_Adam_CV_2027](/files/adam-slocinski-cv.pdf)
+Please find a [PDF version of my CV here](/files/adam-slocinski-cv.pdf).
 
 ## Why the name?
 
@@ -63,7 +61,10 @@ That’s the standard I hold myself to.
 # Writing
 :::
 
-(table with publication date, title, and tags should go here)
+| Title | Date |
+|--------|-----------------------------------------------------------------------------------------------|
+| [Fair AI Preparation Using Super-diversity: Can Super-diversity Enhance Fairness In AI Systems?]() | 2025-08 |
+| [Proceed With Caution: Susanne Langer's Theory of Significant Forms In The Age Of Artificial Intelligence]() | 2020-03 | 
 
 
 ::: {.wow-turquoise}
@@ -74,7 +75,6 @@ A first conversation costs nothing and commits you to nothing. Tell me what you 
 
 Email: [adam(at)balans(dot)ca](mailto:adam@balans.ca)  
 GitHub: [github.com/asloci](https://github.com/asloci)  
-LinkedIn: (insert)
 
 <small>Balans is a disability-owned business with data science and research data management expertise. Collaborating with me may count toward supplier diversity objectives.</small>  
 

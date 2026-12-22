@@ -80,6 +80,15 @@ body {
   color: var(--color-accent);
 }
 
+/* Status line highlight — solid accent background with black text,
+   identical to the link hover treatment (black on #00F5FF ≈ 15.5:1, WCAG AAA) */
+main .status-highlight,
+#quarto-document-content .status-highlight {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+  padding: 0 0.15em;
+}
+
 /* Links to not inherit */
 
 main a,
@@ -204,7 +213,8 @@ main a:hover,
 main a:focus,
 #quarto-document-content a:hover,
 #quarto-document-content a:focus {
-  color: var(--color-accent-light);
+  background-color: var(--color-accent);
+  color: var(--color-primary);
   border-bottom-color: var(--color-accent);
 }
 
@@ -214,24 +224,6 @@ main blockquote,
   color: var(--color-tertiary);
   border-left: 4px solid var(--color-light-grey);
   padding-left: var(--spacing-md);
-  margin-left: 0;
-  font-style: italic;
-}
-
-/* Custom quote box styling */
-main .quote-box p,
-#quarto-document-content .quote-box p {
-  margin-bottom: 0;
-}
-
-main .quote-box,
-#quarto-document-content .quote-box {
-  background-color: var(--color-background-light);
-  text-align: center;
-  font-size: var(--text-body);
-  border-right: 3px solid var(--color-light-grey);
-  border-left: 3px solid var(--color-light-grey);
-  padding: var(--spacing-sm);
   margin-left: 0;
   font-style: italic;
 }
