@@ -41,6 +41,7 @@ pyproject.toml
 
 # Local backups
 *.bak
+*.bak.*
 _axe-checks/
 
 # Local handoff notes (never committed)
