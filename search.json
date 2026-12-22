@@ -1,31 +1,10 @@
 [
   {
-    "objectID": "writing/index.html",
-    "href": "writing/index.html",
-    "title": "Writing",
-    "section": "",
-    "text": "Coming soon\n\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "about/index.html",
-    "href": "about/index.html",
-    "title": "About",
-    "section": "",
-    "text": "Coming soon"
-  },
-  {
-    "objectID": "contact/index.html",
-    "href": "contact/index.html",
-    "title": "Contact",
-    "section": "",
-    "text": "A first conversation costs nothing and commits you to nothing. Tell me what you build or what you hold, and I will say honestly whether I am the right desk for it.\nEmail: adam@balans.ca\nGitHub: github.com/asloci"
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Balans",
     "section": "",
-    "text": "I’m Adam M. Słociński, operating as Balans, an independent, applied AI engineering practice. I help organizations use AI on the data they already have, and help them fill out the regulatory paperwork too.\nI like libraries, cheering for the underdog, and computers that work in airplane mode.\nCheck what I have been up to, including my curriculum vitæ\nRead up on some of the things I have been thinking about\nStart a conversation with me"
+    "text": "I’m Adam M. Słociński, operating as Balans, an independent, applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.\nI can help organizations use AI on the data they already have and fill out the regulatory paperwork too.\nCheck what I have been up to, including my curriculum vitæ\nRead some of the things I think about\nStart a conversation with me\n(table with publication date, title, and tags should go here)\nA first conversation costs nothing and commits you to nothing. Tell me what you want to build or what you are building, and I will say honestly whether I am the right desk for it.\nEmail: adam(at)balans(dot)ca\nGitHub: github.com/asloci\nLinkedIn: (insert)\nBalans is a disability-owned business with data science and research data management expertise. Collaborating with me may count toward supplier diversity objectives.\n© 2026 Adam M. Słociński, operating as Balans"
   },
   {
     "objectID": "index.html#who-this-is-for",
@@ -39,27 +18,41 @@
     "href": "index.html#what-i-can-deliver",
     "title": "Balans",
     "section": "What I can deliver",
-    "text": "What I can deliver\nI build local, in-process, on-device solutions that keep your data private and under your control, designed to meet regulatory compliance. Think WCAG 2.2 accessibility targets; alignment with FAIR principles; submitting an algorithmic assessment impact; or one-pager on your exposure to the EU AI Act; you keep the code, the training, and the documentation.\nI also do readiness support, classification, assessment support, and documentation, without the build. For example, where the EU AI Act calls for a Fundamental Rights Impact Assessment, I draft the working file behind it. Where the AI Literacy Program (Article 4) has to be addressed, I train your staff on your own systems, not slides.\nThis is why the governance advice and the build can come from the same desk."
+    "text": "What I can deliver\nI build local, in-process, on-device solutions that keep your data private and under your control, designed to meet regulatory compliance. I also do readiness support, classification, assessment support, and documentation, without the build. Think small data and AI solutions where accessibility targets, alignment with FAIR principles, submitting an algorithmic assessment impact, or one-pager on your exposure to the EU AI Act, matters.\nThis is why the governance advice and the build can come from the same desk."
   },
   {
     "objectID": "index.html#how-i-work",
     "href": "index.html#how-i-work",
     "title": "Balans",
     "section": "How I work",
-    "text": "How I work\nI believe we have enough compute on our desks and in our pockets to handle most of our data and AI needs. I recommend private and auditable solutions, on infrastructure you control, with no third-party cloud routing unless you choose it.\nEvery engagement is project-based. Prices are quoted per project after scoping, and the scoping report is yours to use however you choose. I work with your team, within your constraints, until the deliverable is complete and handed over. After that, you decide whether to extend the engagement or close it."
+    "text": "How I work\nI believe we have enough compute on our desks and in our pockets to handle most of our data and AI needs. I recommend private and auditable solutions, on infrastructure you control, with no third-party cloud routing unless you choose it.\nEngage with me on a project-by-project basis. Prices are quoted per project after scoping, and the scoping report is yours to use however you choose. I work with your team, within your constraints, until the deliverable is complete and handed over. After that, you decide whether to extend the engagement or close it."
   },
   {
     "objectID": "index.html#what-i-am-not",
     "href": "index.html#what-i-am-not",
     "title": "Balans",
     "section": "What I am not",
-    "text": "What I am not\nFor legal advice, and for the declaration of conformity, you work with counsel. My job is to make sure the file behind it exists.\nFor multi-year vendor lock-in or proprietary system upgrades, you work with your IT department. I do not sell software or platform subscriptions."
+    "text": "What I am not\nFor legal advice, and for the declaration of conformity, you work with counsel. My job is to make sure the file behind it exists.\nFor multi-year vendor lock-in or proprietary system upgrades, you work with your IT department. I have my preferences but I do not sell software or platform subscriptions at this time."
   },
   {
-    "objectID": "index.html#about-the-name",
-    "href": "index.html#about-the-name",
+    "objectID": "index.html#status",
+    "href": "index.html#status",
     "title": "Balans",
-    "section": "About the name",
-    "text": "About the name\nSeveral cultures share the idea of something being “just right” (not too much, not too little). Like the Earth’s axial tilt, a small but well-placed adjustment can be what makes everything feel optimized and well-balanced.\nThat’s the standard I hold myself to."
+    "section": "Status",
+    "text": "Status\nI am currently interested in exploring solutions for:\n- Digital government, including mobile government and diplomatic communications.\n- Fairness, accessibility, and equity from the start of AI development.\n- AI for cultural and archival materials.\nI’m available for scoped AI and data projects."
+  },
+  {
+    "objectID": "index.html#curriculum-vitæ",
+    "href": "index.html#curriculum-vitæ",
+    "title": "Balans",
+    "section": "Curriculum vitæ",
+    "text": "Curriculum vitæ\nPlease find a PDF version of my CV here: Slocinski_Adam_CV_2027"
+  },
+  {
+    "objectID": "index.html#why-the-name",
+    "href": "index.html#why-the-name",
+    "title": "Balans",
+    "section": "Why the name?",
+    "text": "Why the name?\nSeveral cultures share the idea of something being “just right” (not too much, not too little). Like the Earth’s axial tilt, a small but well-placed adjustment can be what makes everything feel optimized and well-balanced.\nThat’s the standard I hold myself to."
   }
 ]
