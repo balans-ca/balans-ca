@@ -10,7 +10,7 @@ I'm Adam M. Słociński, operating as *Balans*, an independent, applied AI engin
 
 I can help organizations use AI on the data they already have and fill out the regulatory paperwork too.  
 
-[Check what I have been up to, including my curriculum vitæ](#about){.cta}  
+[Check my current interests, availability, and curriculum vitæ](#about){.cta}  
 [Read some of the things I think about](#writing){.cta}  
 [Start a conversation with me](#contact){.cta}  
 

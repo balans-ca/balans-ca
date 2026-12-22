@@ -608,4 +608,22 @@ footer.footer .nav-footer-center {
   text-align: left;
 }
 
+/* ============================================
+   TABLES
+   Vertical rhythm: paragraph gap above, section-
+   subtitle gap below; roomier cells.
+   ============================================ */
+main table,
+#quarto-document-content table {
+  margin-top: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+main th,
+main td,
+#quarto-document-content th,
+#quarto-document-content td {
+  padding: var(--spacing-xs) var(--spacing-sm);
+}
+
 
