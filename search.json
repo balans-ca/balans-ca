@@ -4,42 +4,42 @@
     "href": "index.html",
     "title": "Balans",
     "section": "",
-    "text": "I’m Adam M. Słociński, operating as Balans, an independent, applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.\nI can help organizations use AI on the data they already have and fill out the regulatory paperwork too.\nCheck my current interests, availability, and curriculum vitæ\nRead some of the things I think about\nStart a conversation with me\nA first conversation costs nothing and commits you to nothing. Tell me what you want to build or what you are building, and I will say honestly whether I am the right desk for it.\nEmail: adam(at)balans(dot)ca\nGitHub: github.com/asloci\nBalans is a disability-owned business with data science and research data management expertise. Collaborating with me may count toward supplier diversity objectives.\n© 2026 Adam M. Słociński, operating as Balans"
+    "text": "I’m Adam M. Słociński, operating as Balans, an applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.\nI help you make the data you already have governed and AI-ready, and leave audit-ready evidence behind.\nCheck my current interests and curriculum vitæ\nRead some of the things I think about\nStart a conversation with me"
   },
   {
     "objectID": "index.html#who-this-is-for",
     "href": "index.html#who-this-is-for",
     "title": "Balans",
     "section": "Who this is for",
-    "text": "Who this is for\nIf you sell or deploy AI into the EU, and the AI Act’s high-risk rules apply to you, we can work together. Or if you manage a public or cultural institution and want to learn how AI can make your archives digital, I am here for that."
+    "text": "Who this is for\n\nIf you sell or deploy AI into the EU, or your AI output is used in the EU, the AI Act applies to you. I help you prepare by mapping what the Act means for your system, and creating the technical evidence behind your governance and compliance reviews.\nIf you manage a public or cultural institution, such as an archive or a land register, I help you make your collections digital and usable with AI, on infrastructure you control."
   },
   {
     "objectID": "index.html#what-i-can-deliver",
     "href": "index.html#what-i-can-deliver",
     "title": "Balans",
     "section": "What I can deliver",
-    "text": "What I can deliver\nI build local, in-process, on-device solutions that keep your data private and under your control, designed to meet regulatory compliance. I also do readiness support, classification, assessment support, and documentation, without the build. Think small data and AI solutions where accessibility targets, alignment with FAIR principles, submitting an algorithmic assessment impact, or one-pager on your exposure to the EU AI Act, matters.\nThis is why the governance advice and the build can come from the same desk."
+    "text": "What I can deliver\nWhether it is advice or a built solution, both can come from the same workstation because governance evidence is part of the product, not an afterthought.\nAdvice: I map your system’s intended purpose, your role under the AI Act, your data, and your governance and accessibility constraints. I assess readiness and gaps, and set out options for where your data lives, where inference runs, and what you spend. You receive a scoping report and an evidence plan that you own.\nBuild: I curate your private or messy data, build the agreed solution on infrastructure you control, and hand over the code and documentation. During the build I produce the evidence: provenance records, refusal tests (checks that the system declines what it should not answer), logging, monitoring, accessibility evidence, and oversight procedures."
   },
   {
     "objectID": "index.html#how-i-work",
     "href": "index.html#how-i-work",
     "title": "Balans",
     "section": "How I work",
-    "text": "How I work\nI believe we have enough compute on our desks and in our pockets to handle most of our data and AI needs. I recommend private and auditable solutions, on infrastructure you control, with no third-party cloud routing unless you choose it.\nEngage with me on a project-by-project basis. Prices are quoted per project after scoping, and the scoping report is yours to use however you choose. I work with your team, within your constraints, until the deliverable is complete and handed over. After that, you decide whether to extend the engagement or close it."
+    "text": "How I work\nThere is already enough compute on our desks and in our pockets to handle most data and AI needs. I recommend private, auditable solutions on infrastructure you control, with no third-party cloud routing unless you choose it.\nI work as a sole proprietor under my own name. Scope, price, and terms are agreed per project by email. I work with your team, within your constraints, until the deliverable is complete and handed over. After that, you decide whether to extend or close the engagement."
   },
   {
     "objectID": "index.html#what-i-am-not",
     "href": "index.html#what-i-am-not",
     "title": "Balans",
     "section": "What I am not",
-    "text": "What I am not\nFor legal advice, and for the declaration of conformity, you work with counsel. My job is to make sure the file behind it exists.\nFor multi-year vendor lock-in or proprietary system upgrades, you work with your IT department. I have my preferences but I do not sell software or platform subscriptions at this time."
+    "text": "What I am not\nI do not provide legal advice, certify compliance, or sign declarations of conformity. For those, you work with counsel.\nFor multi-year vendor lock-in or proprietary system upgrades, you work with your IT department. I have my preferences, but I do not sell software or platform subscriptions."
   },
   {
-    "objectID": "index.html#status",
-    "href": "index.html#status",
+    "objectID": "index.html#current-interests",
+    "href": "index.html#current-interests",
     "title": "Balans",
-    "section": "Status",
-    "text": "Status\nI’m available for scoped AI and data projects related to:\n- Digital government, including mobile government and diplomatic communications.\n- Fairness, accessibility, and equity from the start of AI development.\n- AI for cultural and archival materials."
+    "section": "Current interests",
+    "text": "Current interests\n\nDigital government, including mobile government and diplomatic communications.\n\nFairness, accessibility, and equity from the start of AI development.\n\nAI for cultural and archival materials."
   },
   {
     "objectID": "index.html#curriculum-vitæ",
@@ -49,10 +49,17 @@
     "text": "Curriculum vitæ\nPlease find a PDF version of my CV here."
   },
   {
-    "objectID": "index.html#why-the-name",
-    "href": "index.html#why-the-name",
+    "objectID": "index.html#writing",
+    "href": "index.html#writing",
     "title": "Balans",
-    "section": "Why the name?",
-    "text": "Why the name?\nSeveral cultures share the idea of something being “just right” (not too much, not too little). Like the Earth’s axial tilt, a small but well-placed adjustment can be what makes everything feel optimized and well-balanced.\nThat’s the standard I hold myself to."
+    "section": "Writing",
+    "text": "Writing\n\n\n\nTitle\nDate\n\n\n\n\nFair AI Preparation Using Super-diversity: Can Super-diversity Enhance Fairness In AI Systems?\n2025-08\n\n\nProceed With Caution: Susanne Langer’s Theory of Significant Forms In The Age Of Artificial Intelligence\n2020-03"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Balans",
+    "section": "Contact",
+    "text": "Contact\nA first conversation costs nothing and commits you to nothing. Tell me what you want to build or what you are building, and I will say honestly whether I am the right desk for it.\nEmail: adam@balans.ca\nGitHub: github.com/asloci\nBalans is a disability-owned business with data science and research data management expertise. Collaborating with me may count toward supplier diversity objectives.\n© 2026 Adam M. Słociński, operating as Balans"
   }
 ]
