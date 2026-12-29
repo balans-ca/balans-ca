@@ -6,9 +6,9 @@ title: "Balans"
 # Responsible AI, applied. 
 :::
 
-I'm Adam M. Słociński, operating as ***Balans***, an applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.  
+I'm Adam M. Słociński, an applied AI engineer who likes libraries, cheering for the underdog, and computers that work in airplane mode.  
 
-I help you make the data you already have governed and AI-ready, and leave audit-ready evidence behind.  
+Operating as ***Balans***, I help make your data governed and AI-ready, with built-in audit trails.  
 
 [Check my current interests and curriculum vitæ](#current-interests){.cta}  
 [Read some of the things I think about](#writing){.cta}  
@@ -67,4 +67,4 @@ GitHub: [github.com/asloci](https://github.com/asloci)
 
 <small>Balans is a disability-owned business with data science and research data management expertise. Collaborating with me may count toward supplier diversity objectives.</small>  
 
-<small>© 2026 Adam M. Słociński, operating as Balans</small>  
+<small>© 2026 Adam M. Słociński, operating as <i><b>Balans</b></i></small>  
