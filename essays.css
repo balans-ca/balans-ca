@@ -17,7 +17,7 @@ Tufte-inspired margin notes, wider reading layout
   --essay-text: #1A1A1A;        /* near-black body text (AAA on light bg) */
   --essay-text-soft: #5C4F44;   /* darker warm brown for secondary text (AA) */
   --essay-blue: #0942C7;        /* signature blue — title meta labels */
-  /* --essay-red: #FF2636; */   /* reserved: accent for margin footnotes */
+  --essay-red: #FF2636;         /* accent red — margin notes, footnotes, TOC border */
   --essay-silver: #C8CDD4;      /* faint silver — banner bottom border */
   /* Override the site-wide turquoise accent for essays */
   --color-accent: #8B6914;       /* dark goldenrod — AA contrast on light bg */
@@ -181,17 +181,17 @@ body:has(.column-margin) {
 
 .column-margin {
   font-family: var(--font-primary);
-  font-size: 0.85rem;
+  font-size: var(--text-body);
   line-height: 1.5;
   color: var(--essay-text-soft);
-  border-left: 2px solid var(--color-accent);
+  border-left: 3px solid var(--essay-red);
   padding-left: var(--spacing-sm);
   margin-bottom: var(--spacing-md);
 }
 
 .column-margin p {
   font-family: var(--font-primary);
-  font-size: 0.85rem;
+  font-size: var(--text-body);
   line-height: 1.5;
   color: var(--essay-text-soft);
   margin-bottom: var(--spacing-xs);
@@ -219,14 +219,15 @@ body:has(.column-margin) {
 section.footnotes {
   margin-top: var(--spacing-xl);
   padding-top: var(--spacing-md);
-  border-top: 1px solid var(--color-light-grey);
+  padding-left: var(--spacing-md);
+  border-left: 3px solid var(--essay-red);
 }
 
 section.footnotes h2 {
   font-family: var(--font-primary);
   font-size: var(--text-h3);
   font-weight: 600;
-  color: var(--color-primary);
+  color: var(--essay-text);
   margin-bottom: var(--spacing-md);
   text-transform: uppercase;
   letter-spacing: 0.05em;
@@ -242,7 +243,8 @@ section.footnotes ol {
 section.footnotes li {
   counter-increment: footnote;
   margin-bottom: var(--spacing-sm);
-  font-size: 0.9rem;
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
   line-height: 1.5;
   color: var(--essay-text-soft);
   padding-left: 2rem;
@@ -256,12 +258,13 @@ section.footnotes li::before {
   font-family: var(--font-primary);
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--color-accent);
+  color: var(--essay-red);
   vertical-align: super;
 }
 
 section.footnotes li p {
-  font-size: 0.9rem;
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
   line-height: 1.5;
   color: var(--essay-text-soft);
   margin-bottom: var(--spacing-xs);
@@ -361,27 +364,26 @@ blockquote p {
 }
 
 /* ============================================
-   TOC — commented out for now, revisit later
+   TOC — sans-serif, body size, red left border
    ============================================ */
 
-/*
 #TOC {
   font-family: var(--font-primary);
-  font-size: 0.95rem;
-  border: 1px solid var(--color-light-grey);
-  border-radius: 4px;
-  padding: var(--spacing-sm) var(--spacing-md);
-  margin-top: var(--spacing-sm);
+  font-size: var(--text-body);
+  border-left: 3px solid var(--essay-red);
+  padding-left: var(--spacing-md);
+  margin-top: var(--spacing-md);
   margin-bottom: var(--spacing-lg);
-  background-color: var(--color-background-light);
 }
 
 #TOC #toc-title,
 #TOC .toc-title {
-  font-family: var(--font-serif);
-  font-size: 1.25rem;
+  font-family: var(--font-primary);
+  font-size: var(--text-h3);
   font-weight: 600;
   color: var(--essay-text);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
   margin-top: 0;
   margin-bottom: var(--spacing-sm);
   padding-top: 0;
@@ -398,19 +400,20 @@ blockquote p {
 
 #TOC li {
   margin-bottom: var(--spacing-xs);
+  font-family: var(--font-primary);
+  font-size: var(--text-body);
 }
 
 #TOC a {
-  color: var(--color-secondary);
+  color: var(--essay-text-soft);
   text-decoration: none;
   border-bottom: none;
 }
 
 #TOC a:hover {
-  color: var(--color-accent);
+  color: var(--essay-blue);
   background-color: transparent;
 }
-*/
 
 /* ============================================
    RESPONSIVE — collapse margins on mobile
