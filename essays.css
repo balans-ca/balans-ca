@@ -213,112 +213,29 @@ body:has(.column-margin) {
 }
 
 /* ============================================
-   FOOTNOTES — styled as margin content
+   FOOTNOTES — now handled by reference-location: margin
+   Footnotes render as inline .column-margin divs.
+   Styled by the .column-margin rules above.
    ============================================ */
-
-/* Override Quarto's appendix wrapper — removes white box background */
-#quarto-appendix {
-  background-color: transparent;
-  padding: 0;
-  margin: 0;
-}
-
-#quarto-appendix.default {
-  background-color: transparent;
-  border: none;
-  box-shadow: none;
-}
-
-section.footnotes {
-  margin-top: var(--spacing-xl);
-  padding-top: var(--spacing-md);
-  padding-left: var(--spacing-md);
-  border-left: 3px solid var(--essay-red);
-  background-color: transparent;
-}
-
-section.footnotes h2 {
-  font-family: var(--font-primary);
-  font-size: var(--text-h3);
-  font-weight: 600;
-  color: var(--essay-text);
-  margin-bottom: var(--spacing-md);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-section.footnotes ol {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  counter-reset: footnote;
-}
-
-section.footnotes li {
-  counter-increment: footnote;
-  margin-bottom: var(--spacing-sm);
-  font-family: var(--font-primary);
-  font-size: var(--text-body);
-  line-height: 1.5;
-  color: var(--essay-text-soft);
-  padding-left: 2rem;
-  position: relative;
-}
-
-section.footnotes li::before {
-  content: counter(footnote);
-  position: absolute;
-  left: 0;
-  font-family: var(--font-primary);
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--essay-red);
-  vertical-align: super;
-}
-
-section.footnotes li p {
-  font-family: var(--font-primary);
-  font-size: var(--text-body);
-  line-height: 1.5;
-  color: var(--essay-text-soft);
-  margin-bottom: var(--spacing-xs);
-}
-
-section.footnotes a {
-  color: var(--color-accent);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-bottom-color 0.2s ease;
-}
-
-section.footnotes a:hover {
-  border-bottom-color: var(--color-accent);
-}
-
-/* Footnote back-references */
-section.footnotes .footnote-back {
-  font-size: 0.8em;
-  margin-left: 0.2em;
-}
 
 /* ============================================
    FOOTNOTE REFERENCES IN TEXT
    ============================================ */
 
-a[href^="#fn-"] {
+a.footnote-ref {
   font-family: var(--font-primary);
   font-size: 0.75em;
   font-weight: 600;
   vertical-align: super;
-  color: var(--color-accent);
+  color: var(--essay-red);
   text-decoration: none;
   border: none;
   padding: 0 0.1em;
   line-height: 0;
 }
 
-a[href^="#fn-"]:hover {
-  background-color: var(--color-accent);
+a.footnote-ref:hover {
+  background-color: var(--essay-red);
   color: var(--color-primary);
 }
 
