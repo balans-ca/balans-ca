@@ -2,7 +2,9 @@ project:
   type: website
   output-dir: _site
   render:
-    - "!handoffs/"
+    - "*.qmd"
+    - "essays/**/*.qmd"
+    - "!handoffs/**"
   resources:
     - files/
     - essays/images/

@@ -4,7 +4,6 @@ author: "Adam Slocinski"
 date: "2026/2027 working draft"
 lang: en
 essay-type: "critical"
-draft: true
 ---
 
 # Editor's note {.unnumbered}
