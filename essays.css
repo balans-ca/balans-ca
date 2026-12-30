@@ -16,6 +16,9 @@ Tufte-inspired margin notes, wider reading layout
   --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
   --essay-text: #1A1A1A;        /* near-black body text (AAA on light bg) */
   --essay-text-soft: #5C4F44;   /* darker warm brown for secondary text (AA) */
+  --essay-blue: #0942C7;        /* signature blue — title meta labels */
+  /* --essay-red: #FF2636; */   /* reserved: accent for margin footnotes */
+  --essay-silver: #C8CDD4;      /* faint silver — banner bottom border */
   /* Override the site-wide turquoise accent for essays */
   --color-accent: #8B6914;       /* dark goldenrod — AA contrast on light bg */
   --color-accent-light: #FFF4CC; /* pastel yellow for backgrounds */
@@ -45,8 +48,9 @@ main h1, main h2, main h3,
 #title-block-header {
   background-color: var(--essay-banner-bg);
   padding: var(--spacing-lg) var(--spacing-md);
-  margin-bottom: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
   border-radius: 4px;
+  border-bottom: 1px solid var(--essay-silver);
 }
 
 #title-block-header .title {
@@ -88,7 +92,7 @@ main h1, main h2, main h3,
   font-family: var(--font-primary);
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--essay-text-soft);
+  color: var(--essay-blue);
   text-transform: uppercase;
   letter-spacing: 0.1em;
   margin-top: var(--spacing-sm);
@@ -375,12 +379,24 @@ blockquote p {
 
 #TOC {
   font-family: var(--font-primary);
-  font-size: 0.9rem;
+  font-size: 0.95rem;
   border: 1px solid var(--color-light-grey);
   border-radius: 4px;
-  padding: var(--spacing-md);
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin-top: var(--spacing-sm);
   margin-bottom: var(--spacing-lg);
   background-color: var(--color-background-light);
+}
+
+#TOC #toc-title,
+#TOC .toc-title {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--essay-text);
+  margin-top: 0;
+  margin-bottom: var(--spacing-sm);
+  padding-top: 0;
 }
 
 #TOC ul {
