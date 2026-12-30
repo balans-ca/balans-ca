@@ -10,13 +10,13 @@ Tufte-inspired margin notes, wider reading layout
 
 :root {
   --essay-banner-bg: #F5F8FC;   /* arctic owl white — cool, blue-tinted (title banner) */
-  --essay-bg: #FAF5EE;          /* white tea — warm, light beige (body background) */
+  --essay-bg: #FDFAF5;          /* white tea — very light warm beige (body) */
   --essay-accent: #FFF4CC;      /* pastel yellow */
   --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
-  --essay-text: #1A1A1A;        /* near-black body text */
-  --essay-text-soft: #6B5D52;   /* warm brown for secondary text */
+  --essay-text: #1A1A1A;        /* near-black body text (AAA on light bg) */
+  --essay-text-soft: #5C4F44;   /* darker warm brown for secondary text (AA) */
   /* Override the site-wide turquoise accent for essays */
-  --color-accent: #E6B800;       /* darker yellow for text/links (AAA contrast) */
+  --color-accent: #8B6914;       /* dark goldenrod — AA contrast on light bg */
   --color-accent-light: #FFF4CC; /* pastel yellow for backgrounds */
 }
 
@@ -46,7 +46,6 @@ main h1, main h2, main h3,
   padding: var(--spacing-lg) var(--spacing-md);
   margin-bottom: var(--spacing-lg);
   border-radius: 4px;
-  border-bottom: 3px solid var(--essay-accent-deep);
 }
 
 #title-block-header .title {
@@ -72,7 +71,7 @@ main h1, main h2, main h3,
   font-family: var(--font-serif);
   font-size: 1.3rem;
   font-style: italic;
-  color: var(--essay-text-soft);
+  color: var(--essay-text);
   margin-top: var(--spacing-xs);
   line-height: 1.4;
 }
@@ -85,6 +84,45 @@ main h1, main h2, main h3,
   margin-top: var(--spacing-sm);
   text-transform: uppercase;
   letter-spacing: 0.08em;
+}
+
+/* ============================================
+   ESSAY HEADINGS — serif, distinct from main site
+   ============================================ */
+
+main h1:not(.unnumbered),
+#quarto-document-content h1:not(.unnumbered) {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--essay-text);
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-md);
+  border-top: 2px solid var(--color-accent);
+  line-height: 1.2;
+}
+
+main h1:first-of-type:not(.unnumbered),
+#quarto-document-content h1:first-of-type:not(.unnumbered) {
+  border-top: none;
+  padding-top: 0;
+  margin-top: var(--spacing-lg);
+}
+
+main h2,
+#quarto-document-content h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--essay-text);
+}
+
+main h3,
+#quarto-document-content h3 {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--essay-text);
 }
 
 /* ============================================
@@ -264,28 +302,12 @@ figcaption a:hover {
    ============================================ */
 
 h1.unnumbered {
-  font-size: var(--text-h2);
-  color: var(--color-tertiary);
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  color: var(--essay-text-soft);
   border-bottom: 2px solid var(--color-light-grey);
   padding-bottom: var(--spacing-xs);
   margin-bottom: var(--spacing-md);
-}
-
-/* ============================================
-   PART DIVIDERS
-   ============================================ */
-
-h1:not(.unnumbered) {
-  font-size: var(--text-h1);
-  margin-top: var(--spacing-xl);
-  padding-top: var(--spacing-md);
-  border-top: 3px solid var(--color-accent);
-}
-
-h1:first-of-type:not(.unnumbered) {
-  border-top: none;
-  padding-top: 0;
-  margin-top: var(--spacing-lg);
 }
 
 /* ============================================
