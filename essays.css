@@ -132,8 +132,8 @@ main h1, main h2, main h3,
    ESSAY HEADINGS — serif, distinct from main site
    ============================================ */
 
-main h1:not(.unnumbered),
-#quarto-document-content h1:not(.unnumbered) {
+main h1,
+#quarto-document-content h1 {
   font-family: var(--font-serif);
   font-size: 2rem;
   font-weight: 600;
@@ -144,8 +144,8 @@ main h1:not(.unnumbered),
   line-height: 1.2;
 }
 
-main h1:first-of-type:not(.unnumbered),
-#quarto-document-content h1:first-of-type:not(.unnumbered) {
+main h1:first-of-type,
+#quarto-document-content h1:first-of-type {
   border-top: none;
   padding-top: 0;
   margin-top: var(--spacing-lg);
@@ -337,19 +337,6 @@ figcaption a {
 figcaption a:hover {
   color: var(--color-accent);
   border-bottom-color: var(--color-accent);
-}
-
-/* ============================================
-   EDITOR'S NOTE / DRAFT BANNER
-   ============================================ */
-
-h1.unnumbered {
-  font-family: var(--font-serif);
-  font-size: 1.5rem;
-  color: var(--essay-text-soft);
-  border-bottom: 2px solid var(--color-light-grey);
-  padding-bottom: var(--spacing-xs);
-  margin-bottom: var(--spacing-md);
 }
 
 /* ============================================
