@@ -66,6 +66,8 @@ main h1, main h2, main h3,
     var(--essay-accent-deep) 65%,
     var(--essay-accent-deep) 100%);
   display: inline;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
 }
 
 #title-block-header .subtitle {
@@ -100,6 +102,26 @@ main h1, main h2, main h3,
   margin-top: 0;
   margin-bottom: 0;
   padding-bottom: 0;
+}
+
+/* Override style.css .date and .author — they set large grey text */
+#title-block-header .date,
+#title-block-header .author {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--essay-text);
+  margin-top: 0;
+  text-transform: none;
+  letter-spacing: normal;
+}
+
+#title-block-header .quarto-title-meta-contents p {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--essay-text);
+  margin: 0;
+  padding: 0;
 }
 
 /* ============================================
