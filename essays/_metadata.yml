@@ -9,6 +9,7 @@ format:
       body-width: 700px
       margin-width: 300px
       gutter-width: 2rem
+    reference-location: margin
     toc: true
     toc-depth: 2
     toc-location: right
