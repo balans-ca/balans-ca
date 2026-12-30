@@ -9,10 +9,11 @@ Tufte-inspired margin notes, wider reading layout
    ============================================ */
 
 :root {
-  --essay-bg: #FDFBF7;          /* rice paper beige */
+  --essay-bg: #F5F8FC;          /* arctic owl white — cool, blue-tinted */
   --essay-accent: #FFF4CC;      /* pastel yellow */
   --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
-  --essay-text: #2A2A2A;        /* slightly softer than pure black */
+  --essay-text: #3A2E28;        /* miso soup — warm dark brown, readable */
+  --essay-text-soft: #6B5D52;   /* softer brown for secondary text */
   /* Override the site-wide turquoise accent for essays */
   --color-accent: #E6B800;       /* darker yellow for text/links (AAA contrast) */
   --color-accent-light: #FFF4CC; /* pastel yellow for backgrounds */
@@ -20,6 +21,19 @@ Tufte-inspired margin notes, wider reading layout
 
 body {
   background-color: var(--essay-bg);
+  color: var(--essay-text);
+}
+
+/* Soften secondary text to warm brown */
+main p,
+#quarto-document-content p {
+  color: var(--essay-text);
+}
+
+main h1, main h2, main h3,
+#quarto-document-content h1,
+#quarto-document-content h2,
+#quarto-document-content h3 {
   color: var(--essay-text);
 }
 
@@ -57,26 +71,19 @@ body {
   font-family: var(--font-serif);
   font-size: 1.3rem;
   font-style: italic;
-  color: var(--color-secondary);
+  color: var(--essay-text-soft);
   margin-top: var(--spacing-xs);
   line-height: 1.4;
 }
 
-#title-block-header .author,
 #title-block-header .date {
   font-family: var(--font-primary);
   font-size: 0.9rem;
   font-weight: 400;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   margin-top: var(--spacing-sm);
   text-transform: uppercase;
   letter-spacing: 0.08em;
-}
-
-#title-block-header .author::before {
-  content: "By ";
-  font-weight: 600;
-  color: var(--color-secondary);
 }
 
 /* ============================================
@@ -95,7 +102,7 @@ body:has(.column-margin) {
   font-family: var(--font-primary);
   font-size: 0.85rem;
   line-height: 1.5;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   border-left: 2px solid var(--color-accent);
   padding-left: var(--spacing-sm);
   margin-bottom: var(--spacing-md);
@@ -105,7 +112,7 @@ body:has(.column-margin) {
   font-family: var(--font-primary);
   font-size: 0.85rem;
   line-height: 1.5;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   margin-bottom: var(--spacing-xs);
 }
 
@@ -156,7 +163,7 @@ section.footnotes li {
   margin-bottom: var(--spacing-sm);
   font-size: 0.9rem;
   line-height: 1.5;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   padding-left: 2rem;
   position: relative;
 }
@@ -175,7 +182,7 @@ section.footnotes li::before {
 section.footnotes li p {
   font-size: 0.9rem;
   line-height: 1.5;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   margin-bottom: var(--spacing-xs);
 }
 
@@ -235,14 +242,14 @@ figcaption {
   font-family: var(--font-primary);
   font-size: 0.85rem;
   line-height: 1.5;
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   margin-top: var(--spacing-xs);
   padding-left: var(--spacing-sm);
   border-left: 2px solid var(--color-light-grey);
 }
 
 figcaption a {
-  color: var(--color-tertiary);
+  color: var(--essay-text-soft);
   border-bottom: 1px solid var(--color-light-grey);
 }
 
@@ -288,7 +295,7 @@ blockquote {
   font-family: var(--font-serif);
   font-size: 1.25rem;
   line-height: 1.5;
-  color: var(--color-primary);
+  color: var(--essay-text);
   border-left: 4px solid var(--color-accent);
   padding-left: var(--spacing-md);
   margin: var(--spacing-lg) 0;
@@ -297,7 +304,7 @@ blockquote {
 
 blockquote p {
   font-size: 1.25rem;
-  color: var(--color-primary);
+  color: var(--essay-text);
   margin-bottom: var(--spacing-sm);
 }
 
