@@ -179,9 +179,11 @@ body:has(.column-margin) {
    MARGIN NOTES (Tufte-style sidenotes)
    ============================================ */
 
-.column-margin {
-  font-family: var(--font-primary);
-  font-size: var(--text-body);
+.column-margin,
+div.column-margin,
+.column-container .column-margin {
+  font-family: var(--font-primary) !important;
+  font-size: var(--text-body) !important;
   line-height: 1.5;
   color: var(--essay-text-soft);
   border-left: 3px solid var(--essay-red);
@@ -189,9 +191,11 @@ body:has(.column-margin) {
   margin-bottom: var(--spacing-md);
 }
 
-.column-margin p {
-  font-family: var(--font-primary);
-  font-size: var(--text-body);
+.column-margin p,
+div.column-margin p,
+.column-container .column-margin p {
+  font-family: var(--font-primary) !important;
+  font-size: var(--text-body) !important;
   line-height: 1.5;
   color: var(--essay-text-soft);
   margin-bottom: var(--spacing-xs);
