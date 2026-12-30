@@ -361,9 +361,10 @@ blockquote p {
 }
 
 /* ============================================
-   TOC — cleaner styling for long-form
+   TOC — commented out for now, revisit later
    ============================================ */
 
+/*
 #TOC {
   font-family: var(--font-primary);
   font-size: 0.95rem;
@@ -409,6 +410,7 @@ blockquote p {
   color: var(--color-accent);
   background-color: transparent;
 }
+*/
 
 /* ============================================
    RESPONSIVE — collapse margins on mobile
