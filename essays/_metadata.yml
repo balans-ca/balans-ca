@@ -1,0 +1,12 @@
+# Default metadata for all essays
+format:
+  html:
+    css:
+      - ../style.css
+      - ../essays.css
+    grid:
+      body-width: 700px
+      margin-width: 300px
+      gutter-width: 2rem
+    toc: true
+    toc-depth: 3

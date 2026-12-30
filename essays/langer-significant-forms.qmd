@@ -1,0 +1,232 @@
+---
+title: "Proceed With Caution: Susanne Langer's Theory of Significant Forms in an Age of Artificial Intelligence"
+author: "Adam Slocinski"
+date: "2026/2027 working draft"
+lang: en
+essay-type: "critical"
+draft: true
+---
+
+# Editor's note {.unnumbered}
+
+This working draft preserves the twelve numbered figure groups and the original image order from the 2020 assignment, plus the unnumbered title image. The main text is a revised version of the submitted speaking notes. It is not a transcript of a delivered presentation.
+
+The assignment was submitted on March 16, 2020, but never presented. The scheduled presentations were cancelled as the school navigated the early weeks of the COVID-19 lockdown.[^submission]
+
+Annotations in the margin labelled "2026/2027 annotation" are later editorial proposals. They are separated from the revised 2020 text so the document can show both the original argument and how my thinking has changed. Accept, rewrite, or delete them before publication.
+
+![Original title-slide image: a symmetrical, star-shaped cactus with green and yellow spines against a black background. Source not recorded in the 2020 materials.](images/langer/title-cactus.jpg){#fig-title}
+
+# Part I: The stake
+
+## Figure 1: One world, not one experience
+
+![Fig. 1. Doughnut-shaped Earth graphic on a yellow background. Source: [Benedetto Cristofani, "The Economist: The World's Economy, Strange New Rules"](http://www.benedettocristofani.net/project/the-economist-the-worlds-economy-strange-new-rules/).](images/langer/fig-01-earth.jpg){#fig-earth}
+
+It was not that long ago that I avoided buses because they held too many people for my liking. Sitting through a lecture could feel just as overwhelming: too loud, too crowded, too much reality arriving at once. Today those rooms do not affect me in quite the same way, and I cannot explain the change by a single cause.
+
+That personal shift is my entry point into chapter three of Susanne Langer's Feeling and Form, "The Symbol of Feeling." My training in conflict studies encourages me to read through post-colonial and structural-violence frameworks. It also makes me suspicious of the assumption that a shared reality must produce a shared experience. Technologies now mediate that experience, and increasingly they appear to speak about it on our behalf.
+
+::: {.column-margin}
+2026/2027 annotation. The bus anecdote still works, but the stronger question is not simply whether reality is shared. It is who has the power to name reality, and what happens when automated systems help name it.
+:::
+
+## Figure 2: Langer and the question of form
+
+![Fig. 2. Portrait of Susanne Langer used on the original slide. Source: [Brain Pickings, "Susanne Langer and the Problems of Art"](https://www.brainpickings.org/2016/10/28/susanne-langer-problems-of-art/).](images/langer/fig-02-langer.jpg){#fig-langer}
+
+This is where Langer enters. She asks what unites works of art without relying on doubtful stories about their origins. Her answer is not expression alone. It is significant form: articulate forms created to present human feeling rather than to state propositions or illustrate events.[^langer]
+
+The question I brought to her argument in 2020 was whether intelligent machines might one day make decisions, produce interpretations, and perhaps create forms of their own. The question I would ask now is more immediate: what happens to human interpretation when machine-generated forms already circulate as if they were meaningful?
+
+::: {.column-margin}
+2026/2027 annotation. I return to Langer when I want a vocabulary for meaning that is not reducible to logic or data. The unfinished question is whether a generated form can present feeling without a form of life behind it.
+:::
+
+# Part II: Langer's argument in four movements
+
+Langer first separates art from expression. A work can be "a symptom of the artist's state of mind" and can indicate "the life of the society from which it stems," including customs, dress, behaviour, violence, or peace. But expression alone does not establish artistic value. Expressive traces can be found, as she notes, "in wastebaskets and in the margins of schoolbooks" as well as in museums.[^langer]
+
+She then distinguishes discursive forms from presentational forms. Maps and graphs state relations between elements and can carry fixed references. Art does not work like a language with a common vocabulary. Its forms have no single unequivocal reference; they present patterns of sentience and feeling for experience.
+
+Against accounts that treat art as merely the fulfilment of biological needs, Langer argues that art is "the autonomous and essential factor that it is in every human culture." Otherwise, she asks, how could people "from the cave dwellers of Altamira to the early Greeks" recognize something as art long before us?
+
+Finally, craftsmanship gives her argument a common denominator across expressive forms. Art does more than arrange qualitative things or soothe the senses. It creates forms through which otherwise ineffable feeling becomes tangible: "art is the creation of forms symbolic of human feeling."[^langer]
+
+::: {.column-margin}
+2026/2027 annotation. "Significant form" is associated with Clive Bell's Art (1914). Langer's distinctive contribution is her account of presentational symbolism. Naming Bell would make the intellectual lineage more precise.[^bell]
+:::
+
+## Figure 3: The Sulawesi hunting scene
+
+![Fig. 3. Prehistoric rock-art surface from South Sulawesi, including the hunting scene discussed by Aubert and colleagues. Source: [Aubert et al., "Earliest hunting scene in prehistoric art," Nature 576, 442-445 (2019)](https://doi.org/10.1038/s41586-019-1806-y).](images/langer/fig-03-sulawesi-cave.jpg){#fig-sulawesi}
+
+The Sulawesi painting shows human figures and an animal in a narrative scene. Aubert and colleagues dated the hunting scene to at least 43,900 years ago in their 2019 Nature paper, making it the earliest known hunting scene at that time.[^sulawesi]
+
+For Langer, its importance is not simply that it is old or that it expresses a hunter's state of mind. The question is how lines and relations on a rock surface organize experience into a form that others can encounter. The painting can tell a story, but its artistic force cannot be reduced to the information that a story transmits.
+
+::: {.column-margin}
+2026/2027 annotation. Date-stamp this claim. Tie "earliest" explicitly to the 2019 paper, and update the wording if you want the current dating record rather than the record as it stood when the assignment was written.
+:::
+
+## Figure 4: The Kabasaran dancer
+
+![Fig. 4. A Kabasaran ceremonial dancer in red and gold dress with an elaborate feather headdress, photographed by Barry Kusuma. Source: [Good News From Indonesia](https://www.goodnewsfromindonesia.id/wp-content/uploads/images/source/giohart/Merah---Kabasaran---Sulawesi-02---Barry-Kusuma.jpg).](images/langer/fig-04-kabasaran.jpg){#fig-kabasaran}
+
+The second Sulawesi image shows a Kabasaran ceremonial dancer, not the bird-headed hunters bringing down a buffalo. That description belongs to Figure 3. Placed beside the cave painting, the photograph raises a different question: what happens when a form is not preserved on a wall but enacted by a living community?
+
+The comparison is formal, not a claim of direct historical continuity. Both images invite attention to gesture, ornament, rhythm, and collective experience. They do not, by themselves, establish a lineage between the two practices.
+
+::: {.column-margin}
+2026/2027 annotation. This correction improves the argument. It also exposes a risk in the original slide: pairing images from different periods can imply a lineage that the evidence does not establish. Say "juxtaposition," not "continuity," unless you can support the latter.
+:::
+
+## Figure 5: Stańczyk and the limits of expression
+
+![Fig. 5. Jan Matejko, Stańczyk (1862). Source: [Wikipedia, "Stańczyk (painting)," original slide image](https://en.wikipedia.org/wiki/Sta%C5%84czyk_%28painting%29#/media/).](images/langer/fig-05-stanczyk.jpg){#fig-stanczyk}
+
+Jan Matejko's Stańczyk shows the court jester alone and dejected while celebration continues beyond him. The painting can be read as an expression of political anxiety, but Langer's question is more specific: how do figure, gesture, colour, and space make feeling present?
+
+Expression names what the work may communicate. Significant form names the achieved organization through which a viewer experiences it. That distinction is the conceptual hinge of the chapter.
+
+::: {.column-margin}
+2026/2027 annotation. Keep this distinction explicit. It prevents the later examples from becoming a general discussion of whatever images happen to evoke a response.
+:::
+
+## Figure 6: The Raft of the Medusa
+
+![Fig. 6. Théodore Géricault, The Raft of the Medusa (1818-1819). Source: [Musée du Louvre](https://www.louvre.fr/en/oeuvre-notices/raft-medusa).](images/langer/fig-06-raft.jpg){#fig-medusa}
+
+Théodore Géricault's The Raft of the Medusa responds to the 1816 wreck of the French frigate Méduse off Arguin Bank, Mauritania. After the ship ran aground, 147 people were placed on a makeshift raft; 15 survived. The original notes located the wreck off Angola and called the painting "Rafts of the Medusa." Both errors are corrected here.[^medusa]
+
+The painting can indicate violence and abandonment, but its artistic force lies in how bodies, gazes, and diagonal movement organize desperation into a form viewers can confront. A historical report can describe the event. It does not reproduce the experience that Géricault's composition makes available.
+
+::: {.column-margin}
+2026/2027 annotation. Do not use historical suffering only as evidence that art expresses social conditions. Langer's stronger question is why this particular composition continues to produce an experience that a report of the event cannot reproduce.
+:::
+
+# Part III: The question applied
+
+The remaining figures test Langer's argument against forms made, sold, modelled, or generated in a technological culture. The issue is not whether machines are already sentient. It is whether human feeling remains visible in the forms through which people interpret their world.
+
+## Figure 7: Arrival and non-linear forms
+
+::: {layout-ncol=2}
+![Fig. 7a. Inkblot-like forms from Arrival. Source: [This Is Barry, "Arrival (2016) Movie Plot Ending Explained"](https://www.thisisbarry.com/film/arrival-2016-movie-plot-ending-explained/).](images/langer/fig-07a-arrival-forms.jpg){#fig-arrival-forms}
+
+![Fig. 7b. A silhouetted listener facing a projected circular form. Source: [This Is Barry](https://www.thisisbarry.com/film/arrival-2016-movie-plot-ending-explained/).](images/langer/fig-07b-arrival-listener.jpg){#fig-arrival-listener}
+:::
+
+Arrival gives human specialists inkblot-like alien forms to interpret. The forms do not translate into a fixed vocabulary. Their meaning depends on non-linear patterns of perception and feeling.
+
+They offer a useful fictional counterpart to Langer's presentational symbols: something is communicated, but not by matching each sign to a dictionary definition. The question is whether such forms can convey what ordinary discursive language leaves out.[^arrival]
+
+::: {.column-margin}
+2026/2027 annotation. I would now separate this from the question of machine sentience. The nearer problem is interpretive dependence: when people treat a generated form as meaningful, what assumptions are they importing, and who designed the system that supplied it?
+:::
+
+## Figure 8: Jeff Koons and the market
+
+![Fig. 8. A visitor photographing Jeff Koons's Rabbit in a gallery. Source: [NPR, "Jeff Koons' Rabbit Fetches $91 Million at Auction"](https://www.npr.org/2019/05/16/723888420/jeff-koons-rabbit-fetches-91-million-auction-record-for-work-by-living-artist).](images/langer/fig-08-koons-rabbit.jpg){#fig-koons}
+
+Jeff Koons's Rabbit sold for US$91.1 million in May 2019, then an auction record for a work by a living artist.[^koons] The original notes asked whether the work narrows or expands human experience. That question remains useful, but price cannot answer it.
+
+A market record measures demand and status. Langer asks what the polished, reflective form does to a viewer's felt experience. Those questions are related, but they are not the same.
+
+::: {.column-margin}
+2026/2027 annotation. This is where my conflict-studies lens becomes explicit. The auction context does not settle the aesthetic question, but it does shape who gets to speak, who gets collected, and whose forms institutions treat as significant.
+:::
+
+## Figure 9: Imma and the virtual model
+
+![Fig. 9. Three campaign images used on the original slide. Source: [Designboom, "Virtual Girl CGI Magazine Model"](https://www.designboom.com/design/virtual-girl-cgi-magazine-model-05-08-2019/). The slide alone does not establish which figure is Imma.](images/langer/fig-09-campaign.jpg){#fig-imma}
+
+The original slide asks whether viewers can identify Imma, the virtual model, among three campaign images. That quiz should be retained only if the original i-D Japan layout supports it. The slide alone does not establish the identification.
+
+The deeper question is what changes when a fashion form is human-authored but not attached to a human body. Does the image present human feeling, simulate its signs, or ask viewers to supply the feeling themselves?
+
+::: {.column-margin}
+2026/2027 annotation. The important distinction is not real versus fake. It is among human authorship, human embodiment, and machine generation. Collapsing those categories makes the argument easier but weaker.
+:::
+
+## Figure 10: Daniel Brown and generated forms
+
+::: {layout-ncol=3}
+![](images/langer/fig-10-01.jpg)
+
+![](images/langer/fig-10-02.jpg)
+
+![](images/langer/fig-10-03.jpg)
+
+![](images/langer/fig-10-04.jpg)
+
+![](images/langer/fig-10-05.jpg)
+
+![](images/langer/fig-10-06.jpg)
+
+![](images/langer/fig-10-07.jpg)
+
+![](images/langer/fig-10-08.jpg)
+
+![](images/langer/fig-10-09.jpg)
+:::
+
+Fig. 10. Nine images from the original slide. Source: [danielbrowns.com](http://danielbrowns.com). The slide does not document the provenance of each image.
+
+Daniel Brown's images give the original argument its most uncertain evidence. The 2020 notes described them as machine-learning-generated forms mimicking a science-fiction aesthetic, but the slide does not establish which images are generated, which are photographs or artworks, or what Brown claims about his process.[^brown]
+
+Before publication, identify those provenances. The conceptual question can remain: when software helps produce a form, where do we locate the human feeling that Langer says art makes symbolic?
+
+::: {.column-margin}
+2026/2027 annotation. My later question is less "Is there feeling in the code?" and more "Who chooses the data, the tools, the defaults, and the context?" That shifts the analysis from machine interiority to human and institutional power.
+:::
+
+## Figure 11: Sheikh Lotfollah Mosque
+
+![Fig. 11. The dome interior of Sheikh Lotfollah Mosque in Isfahan, with geometric tilework and calligraphy. Source: [Gravity.ir architecture gallery](http://gravity.ir/galleries/architecture/sheikh-lotfollah-mosque/).](images/langer/fig-11-mosque.jpg){#fig-mosque}
+
+The dome of Sheikh Lotfollah Mosque brings the argument back to craftsmanship. Calligraphy, tilework, geometry, and light organize a space in which feeling becomes tangible.
+
+The original notes contrasted this human achievement with lines of code, but the contrast should not be absolute. Software is also made by people, within institutions and material conditions. Langer's question is how a formed artifact presents feeling, not whether its maker used a chisel or a compiler.
+
+::: {.column-margin}
+2026/2027 annotation. This revision avoids a simple human-versus-machine opposition. It also leaves room for a harder question: who is included in the "human feeling" that a canonical artwork is said to present?
+:::
+
+## Figure 12: Closing image and final caution
+
+![Fig. 12. Colourful abstract structure used on the original closing slide. Source not recorded in the 2020 materials; confirm provenance or replace the image before publication.](images/langer/fig-12-closing.jpg){#fig-closing}
+
+I do not want my daughter to inherit a world in which machines claim the authority of faith while people surrender the work of interpreting their own experience. If we do not speak up now about what it means to be human and what role technology should have, we risk tapping and typing away our significance.
+
+Langer does not give us a policy. She gives us a reason to protect the forms through which feeling can still become shared experience.
+
+::: {.column-margin}
+2026/2027 annotation. The emphasis has shifted from a warning about future machine sentience to a present concern about outsourced interpretation. That is a different argument, and the final version should say which one you want to defend.
+:::
+
+# References and publication notes {.unnumbered}
+
+Langer, S. K. (1953). "The Symbol of Feeling." In Feeling and Form: A Theory of Art, 24-41. New York: Charles Scribner's Sons.
+
+Bell, Clive (1914). Art. London: Chatto & Windus.
+
+Aubert, M., Lebe, R., Oktaviana, A. A., et al. (2019). "Earliest hunting scene in prehistoric art." Nature, 576, 442-445. [https://doi.org/10.1038/s41586-019-1806-y](https://doi.org/10.1038/s41586-019-1806-y).
+
+Image sources appear in the captions. Including an image in this draft does not establish permission to republish it. Check the licence or obtain permission for each image, and replace the extracted slide images with higher-resolution files where possible. The title image and Figure 12 have no recorded source in the supplied materials.
+
+[^submission]: Original assignment cover sheet: HTP 1102, Approaches in the Humanities: Interpreting the Human Experience, Saint Paul University. Submitted to Dr. Rajesh C. Shukla on Monday, March 16, 2020. According to the author's later account, the presentation did not take place because presentations were cancelled during the early lockdown.
+
+[^langer]: Langer (1953), especially pp. 24-25, 34, 36, 38, and 40. Quotations in this draft follow the wording and page references in the original 2020 speaking notes; check them against the edition used for the final publication.
+
+[^bell]: Clive Bell introduced "significant form" in Art (1914). See [Tate, "Significant form"](https://www.tate.org.uk/art/art-terms/s/significant-form) and [Wikipedia, "Significant form"](https://en.wikipedia.org/wiki/Significant_form). Langer's mature account develops the idea through presentational symbolism rather than simply adopting Bell's formulation.
+
+[^sulawesi]: Aubert et al. (2019), [Nature](https://www.nature.com/articles/s41586-019-1806-y), report a minimum age of at least 43,900 years for the hunting scene. The wording here preserves the state of the evidence cited in 2020.
+
+[^medusa]: For the painting and the historical event, see [The Raft of the Medusa](https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa) and the [Louvre's catalogue entry](https://www.louvre.fr/en/oeuvre-notices/raft-medusa). Verify the final historical wording against a museum or scholarly source before publication.
+
+[^arrival]: The images come from the source page listed in the caption. The film reference is Arrival (2016). The interpretation here is the author's application of Langer, not a claim about the film's production.
+
+[^koons]: [NPR, May 16, 2019](https://www.npr.org/2019/05/16/723888420/jeff-koons-rabbit-fetches-91-million-auction-record-for-work-by-living-artist). The record described here is time-specific and should not be presented as a current record without checking.
+
+[^brown]: [danielbrowns.com](http://danielbrowns.com). The original slide supplies no per-image credits or process notes. This is a provenance gap, not evidence that every image was machine-generated.

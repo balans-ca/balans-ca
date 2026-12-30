@@ -1,0 +1,287 @@
+/*
+BALANS Essays — long-form prose styles
+Tufte-inspired margin notes, wider reading layout
+*/
+
+/* ============================================
+   ESSAY LAYOUT — wider grid for margin notes
+   ============================================ */
+
+body:has(.column-margin) {
+  --text-body: 1.125rem;
+}
+
+/* ============================================
+   MARGIN NOTES (Tufte-style sidenotes)
+   ============================================ */
+
+.column-margin {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-tertiary);
+  border-left: 2px solid var(--color-accent);
+  padding-left: var(--spacing-sm);
+  margin-bottom: var(--spacing-md);
+}
+
+.column-margin p {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-tertiary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.column-margin p:first-child {
+  margin-top: 0;
+}
+
+.column-margin p:last-child {
+  margin-bottom: 0;
+}
+
+/* Highlight the "2026/2027 annotation" label */
+.column-margin p strong:first-child,
+.column-margin p em:first-child {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* ============================================
+   FOOTNOTES — styled as margin content
+   ============================================ */
+
+section.footnotes {
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-light-grey);
+}
+
+section.footnotes h2 {
+  font-family: var(--font-primary);
+  font-size: var(--text-h3);
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-md);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+section.footnotes ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: footnote;
+}
+
+section.footnotes li {
+  counter-increment: footnote;
+  margin-bottom: var(--spacing-sm);
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-tertiary);
+  padding-left: 2rem;
+  position: relative;
+}
+
+section.footnotes li::before {
+  content: counter(footnote);
+  position: absolute;
+  left: 0;
+  font-family: var(--font-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+  vertical-align: super;
+}
+
+section.footnotes li p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-tertiary);
+  margin-bottom: var(--spacing-xs);
+}
+
+section.footnotes a {
+  color: var(--color-accent);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-bottom-color 0.2s ease;
+}
+
+section.footnotes a:hover {
+  border-bottom-color: var(--color-accent);
+}
+
+/* Footnote back-references */
+section.footnotes .footnote-back {
+  font-size: 0.8em;
+  margin-left: 0.2em;
+}
+
+/* ============================================
+   FOOTNOTE REFERENCES IN TEXT
+   ============================================ */
+
+a[href^="#fn-"] {
+  font-family: var(--font-primary);
+  font-size: 0.75em;
+  font-weight: 600;
+  vertical-align: super;
+  color: var(--color-accent);
+  text-decoration: none;
+  border: none;
+  padding: 0 0.1em;
+  line-height: 0;
+}
+
+a[href^="#fn-"]:hover {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+/* ============================================
+   FIGURES — full-width with captions
+   ============================================ */
+
+figure {
+  margin: var(--spacing-lg) 0;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 2px;
+}
+
+figcaption {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-tertiary);
+  margin-top: var(--spacing-xs);
+  padding-left: var(--spacing-sm);
+  border-left: 2px solid var(--color-light-grey);
+}
+
+figcaption a {
+  color: var(--color-tertiary);
+  border-bottom: 1px solid var(--color-light-grey);
+}
+
+figcaption a:hover {
+  color: var(--color-accent);
+  border-bottom-color: var(--color-accent);
+}
+
+/* ============================================
+   EDITOR'S NOTE / DRAFT BANNER
+   ============================================ */
+
+h1.unnumbered {
+  font-size: var(--text-h2);
+  color: var(--color-tertiary);
+  border-bottom: 2px solid var(--color-light-grey);
+  padding-bottom: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+}
+
+/* ============================================
+   PART DIVIDERS
+   ============================================ */
+
+h1:not(.unnumbered) {
+  font-size: var(--text-h1);
+  margin-top: var(--spacing-xl);
+  padding-top: var(--spacing-md);
+  border-top: 3px solid var(--color-accent);
+}
+
+h1:first-of-type:not(.unnumbered) {
+  border-top: none;
+  padding-top: 0;
+  margin-top: var(--spacing-lg);
+}
+
+/* ============================================
+   BLOCKQUOTES — pull quotes for essays
+   ============================================ */
+
+blockquote {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--color-primary);
+  border-left: 4px solid var(--color-accent);
+  padding-left: var(--spacing-md);
+  margin: var(--spacing-lg) 0;
+  font-style: italic;
+}
+
+blockquote p {
+  font-size: 1.25rem;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+
+/* ============================================
+   TOC — cleaner styling for long-form
+   ============================================ */
+
+#TOC {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  border: 1px solid var(--color-light-grey);
+  border-radius: 4px;
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  background-color: var(--color-background-light);
+}
+
+#TOC ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#TOC ul ul {
+  padding-left: var(--spacing-md);
+}
+
+#TOC li {
+  margin-bottom: var(--spacing-xs);
+}
+
+#TOC a {
+  color: var(--color-secondary);
+  text-decoration: none;
+  border-bottom: none;
+}
+
+#TOC a:hover {
+  color: var(--color-accent);
+  background-color: transparent;
+}
+
+/* ============================================
+   RESPONSIVE — collapse margins on mobile
+   ============================================ */
+
+@media (max-width: 768px) {
+  .column-margin {
+    border-left: none;
+    border-top: 2px solid var(--color-accent);
+    padding-left: 0;
+    padding-top: var(--spacing-xs);
+    margin-top: var(--spacing-sm);
+    font-size: 0.9rem;
+  }
+
+  blockquote {
+    font-size: 1.1rem;
+  }
+
+  blockquote p {
+    font-size: 1.1rem;
+  }
+}

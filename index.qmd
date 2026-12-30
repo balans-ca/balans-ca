@@ -11,7 +11,7 @@ I'm Adam M. Słociński, an applied AI engineer who likes libraries, cheering fo
 Operating as ***Balans***, I help make your data governed and AI-ready, with built-in audit trails.  
 
 [Check my current interests and curriculum vitæ](#current-interests){.cta}  
-[Read some of the things I think about](#writing){.cta}  
+[Read some of the things I think about](#essays){.cta}  
 [Start a conversation with me](#contact){.cta}  
 
 ## Who this is for
@@ -50,12 +50,12 @@ For multi-year vendor lock-in or proprietary system upgrades, you work with your
 
 Please find a [PDF version of my CV here](https://balans.ca/files/adam-slocinski-cv.pdf).
 
-## Writing
+## Essays
 
-| Title | Date |
-|--------|-----------------------------------------------------------------------------------------------|
-| [Fair AI Preparation Using Super-diversity: Can Super-diversity Enhance Fairness In AI Systems?]() | 2025-08 |
-| [Proceed With Caution: Susanne Langer's Theory of Significant Forms In The Age Of Artificial Intelligence]() | 2020-03 | 
+| Title | Type | Date |
+|-------|------|------|
+| [Fair AI Preparation Using Super-diversity: Can Super-diversity Enhance Fairness In AI Systems?]() | deliberative | 2025-08 |
+| [Proceed With Caution: Susanne Langer's Theory of Significant Forms In The Age Of Artificial Intelligence](essays/langer-significant-forms.html) | critical | 2020-03 |
 
 
 ## Contact

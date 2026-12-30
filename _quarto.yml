@@ -1,8 +1,11 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "!handoffs/"
   resources:
     - files/
+    - essays/images/
 
 website:
   title: "Balans"
