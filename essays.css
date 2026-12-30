@@ -9,8 +9,9 @@ Tufte-inspired margin notes, wider reading layout
    ============================================ */
 
 :root {
-  --essay-banner-bg: #F5F8FC;   /* arctic owl white — cool, blue-tinted (title banner) */
-  --essay-bg: #FDFAF5;          /* white tea — very light warm beige (body) */
+  --essay-banner-bg: #F5F8FC;   /* arctic owl white — cool, blue-tinted */
+  --essay-bg: #F5F8FC;          /* same as banner — unified cool white */
+  /* --essay-bg: #FDFAF5; */    /* reserved: white tea — warm light beige */
   --essay-accent: #FFF4CC;      /* pastel yellow */
   --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
   --essay-text: #1A1A1A;        /* near-black body text (AAA on light bg) */
@@ -76,14 +77,29 @@ main h1, main h2, main h3,
   line-height: 1.4;
 }
 
-#title-block-header .date {
+/* Title block meta: labels uppercase sans, values serif */
+#title-block-header .quarto-title-meta {
+  margin-top: var(--spacing-md);
+}
+
+#title-block-header .quarto-title-meta-heading {
   font-family: var(--font-primary);
-  font-size: 0.9rem;
-  font-weight: 400;
+  font-size: 0.75rem;
+  font-weight: 600;
   color: var(--essay-text-soft);
-  margin-top: var(--spacing-sm);
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
+  margin-top: var(--spacing-sm);
+  margin-bottom: 0;
+}
+
+#title-block-header .quarto-title-meta-contents {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--essay-text);
+  margin-top: 0;
+  margin-bottom: 0;
+  padding-bottom: 0;
 }
 
 /* ============================================

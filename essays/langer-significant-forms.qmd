@@ -1,8 +1,17 @@
 ---
 title: "Proceed With Caution"
 subtitle: "Susanne Langer's Theory of Significant Forms in an Age of Artificial Intelligence"
+
+author: "Adam M. Słociński"
 date: 2026-12-29
 lang: en
+
+format:
+  html:
+    toc: true
+    toc-location: body
+    toc-title: Contents
+    toc-depth: 1
 ---
 
 # Editor's note {.unnumbered}
