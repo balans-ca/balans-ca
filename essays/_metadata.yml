@@ -4,6 +4,7 @@ format:
     css:
       - ../style.css
       - ../essays.css
+    page-layout: full
     grid:
       body-width: 700px
       margin-width: 300px
