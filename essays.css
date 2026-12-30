@@ -9,11 +9,12 @@ Tufte-inspired margin notes, wider reading layout
    ============================================ */
 
 :root {
-  --essay-bg: #F5F8FC;          /* arctic owl white — cool, blue-tinted */
+  --essay-banner-bg: #F5F8FC;   /* arctic owl white — cool, blue-tinted (title banner) */
+  --essay-bg: #FAF5EE;          /* white tea — warm, light beige (body background) */
   --essay-accent: #FFF4CC;      /* pastel yellow */
   --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
-  --essay-text: #3A2E28;        /* miso soup — warm dark brown, readable */
-  --essay-text-soft: #6B5D52;   /* softer brown for secondary text */
+  --essay-text: #1A1A1A;        /* near-black body text */
+  --essay-text-soft: #6B5D52;   /* warm brown for secondary text */
   /* Override the site-wide turquoise accent for essays */
   --color-accent: #E6B800;       /* darker yellow for text/links (AAA contrast) */
   --color-accent-light: #FFF4CC; /* pastel yellow for backgrounds */
@@ -24,7 +25,6 @@ body {
   color: var(--essay-text);
 }
 
-/* Soften secondary text to warm brown */
 main p,
 #quarto-document-content p {
   color: var(--essay-text);
@@ -42,10 +42,11 @@ main h1, main h2, main h3,
    ============================================ */
 
 #title-block-header {
-  background-color: var(--essay-accent);
+  background-color: var(--essay-banner-bg);
   padding: var(--spacing-lg) var(--spacing-md);
   margin-bottom: var(--spacing-lg);
   border-radius: 4px;
+  border-bottom: 3px solid var(--essay-accent-deep);
 }
 
 #title-block-header .title {
