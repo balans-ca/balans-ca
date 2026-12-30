@@ -4,6 +4,82 @@ Tufte-inspired margin notes, wider reading layout
 */
 
 /* ============================================
+   ESSAY-SPECIFIC COLOR OVERRIDES
+   Rice paper background, pastel yellow accents
+   ============================================ */
+
+:root {
+  --essay-bg: #FDFBF7;          /* rice paper beige */
+  --essay-accent: #FFF4CC;      /* pastel yellow */
+  --essay-accent-deep: #FFE08A; /* deeper pastel yellow for hover */
+  --essay-text: #2A2A2A;        /* slightly softer than pure black */
+  /* Override the site-wide turquoise accent for essays */
+  --color-accent: #E6B800;       /* darker yellow for text/links (AAA contrast) */
+  --color-accent-light: #FFF4CC; /* pastel yellow for backgrounds */
+}
+
+body {
+  background-color: var(--essay-bg);
+  color: var(--essay-text);
+}
+
+/* ============================================
+   TITLE BLOCK — pastel yellow banner
+   ============================================ */
+
+#title-block-header {
+  background-color: var(--essay-accent);
+  padding: var(--spacing-lg) var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+  border-radius: 4px;
+}
+
+#title-block-header .title {
+  font-family: var(--font-primary);
+  font-size: 2.5rem;
+  font-weight: 700;
+  font-style: italic;
+  color: var(--color-primary);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin: 0;
+  padding: 0;
+  /* Pastel yellow highlighter effect (repurposed from .wow-turquoise) */
+  background: linear-gradient(180deg,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0) 65%,
+    var(--essay-accent-deep) 65%,
+    var(--essay-accent-deep) 100%);
+  display: inline;
+}
+
+#title-block-header .subtitle {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-style: italic;
+  color: var(--color-secondary);
+  margin-top: var(--spacing-xs);
+  line-height: 1.4;
+}
+
+#title-block-header .author,
+#title-block-header .date {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  font-weight: 400;
+  color: var(--color-tertiary);
+  margin-top: var(--spacing-sm);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+#title-block-header .author::before {
+  content: "By ";
+  font-weight: 600;
+  color: var(--color-secondary);
+}
+
+/* ============================================
    ESSAY LAYOUT — wider grid for margin notes
    ============================================ */
 

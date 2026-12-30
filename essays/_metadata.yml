@@ -9,4 +9,9 @@ format:
       margin-width: 300px
       gutter-width: 2rem
     toc: true
-    toc-depth: 3
+    toc-depth: 2
+    toc-location: right
+    number-sections: false
+    embed-resources: true
+    title-block-banner: true
+    title-block-style: plain

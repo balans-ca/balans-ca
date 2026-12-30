@@ -1,9 +1,9 @@
 ---
-title: "Proceed With Caution: Susanne Langer's Theory of Significant Forms in an Age of Artificial Intelligence"
+title: "Proceed With Caution"
+subtitle: "Susanne Langer's Theory of Significant Forms in an Age of Artificial Intelligence"
 author: "Adam Slocinski"
-date: "2026/2027 working draft"
+date: 2026-12-29
 lang: en
-essay-type: "critical"
 ---
 
 # Editor's note {.unnumbered}
