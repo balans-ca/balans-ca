@@ -216,11 +216,25 @@ body:has(.column-margin) {
    FOOTNOTES — styled as margin content
    ============================================ */
 
+/* Override Quarto's appendix wrapper — removes white box background */
+#quarto-appendix {
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+}
+
+#quarto-appendix.default {
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+}
+
 section.footnotes {
   margin-top: var(--spacing-xl);
   padding-top: var(--spacing-md);
   padding-left: var(--spacing-md);
   border-left: 3px solid var(--essay-red);
+  background-color: transparent;
 }
 
 section.footnotes h2 {
